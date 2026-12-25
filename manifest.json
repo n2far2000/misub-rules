@@ -1,0 +1,415 @@
+{
+  "generatedAt": "2026-12-25T23:59:10.615Z",
+  "generator": "subboost2misub.mjs",
+  "upstream": {
+    "subboostCommit": "fb4615c",
+    "structureFingerprint": "08c0d6b2f2a938bfa3ccdfb56eb47d3160a0615558e675a8aacf3601ef04c17e",
+    "generatedAt": "2026-12-25T23:59:10.615Z",
+    "presets": [
+      "full",
+      "standard",
+      "minimal"
+    ]
+  },
+  "ruleBaseUrl": "https://cdn.jsdelivr.net/gh/n2far2000/misub-rules@dist",
+  "presets": {
+    "full": {
+      "label": "完整版",
+      "groups": 33,
+      "rules": 94,
+      "runs": 32
+    },
+    "standard": {
+      "label": "标准版",
+      "groups": 14,
+      "rules": 24,
+      "runs": 12
+    },
+    "minimal": {
+      "label": "精简版",
+      "groups": 7,
+      "rules": 9,
+      "runs": 5
+    }
+  },
+  "ruleSets": {
+    "runs": 32,
+    "formats": [
+      "clash",
+      "singbox"
+    ],
+    "sourceListCount": 93
+  },
+  "files": [
+    {
+      "path": "misub-remote/SubBoost_Full_MiSub_clash.ini",
+      "bytes": 9038,
+      "sha256": "5cd5b712b8f055835196074770a343f0a5a5de028a76b6a07abf681e5e90336b"
+    },
+    {
+      "path": "misub-remote/SubBoost_Full_MiSub_singbox.ini",
+      "bytes": 9030,
+      "sha256": "ed0506957be5092f3bf79f7a4cea5f1dbeee3eaced934c1dc3324bc051e240ad"
+    },
+    {
+      "path": "misub-remote/SubBoost_Minimal_MiSub_clash.ini",
+      "bytes": 2659,
+      "sha256": "8e3e3e50a983bf37eb6e53e6d4c450c43fc691b9c256c75cbf24f5cace39a349"
+    },
+    {
+      "path": "misub-remote/SubBoost_Minimal_MiSub_singbox.ini",
+      "bytes": 2597,
+      "sha256": "91c658084b94c00f6f8b564812be9aab95a3285e70e6079a57e7e1307fd37186"
+    },
+    {
+      "path": "misub-remote/SubBoost_Standard_MiSub_clash.ini",
+      "bytes": 4337,
+      "sha256": "21b6625dfbbfecae26355e4d9203949bf623c9d443623e2a6c177ba7bcbca476"
+    },
+    {
+      "path": "misub-remote/SubBoost_Standard_MiSub_singbox.ini",
+      "bytes": 4289,
+      "sha256": "0fdc924ab91db4768e0cb659fa55c074f36471f6c67f13795a2a96f0043ba97b"
+    },
+    {
+      "path": "misub/SubBoost_Full_MiSub.ini",
+      "bytes": 9800,
+      "sha256": "c75945feb0ec0aaf354cf001d30af655c7c9bd9c4b2c1b5da20978553777f8bf"
+    },
+    {
+      "path": "misub/SubBoost_Minimal_MiSub.ini",
+      "bytes": 2609,
+      "sha256": "9cc7e6d96dc4441bed5e65feca0955cc0c0195bdc84ee9ebf5c2b7fffa5e42fc"
+    },
+    {
+      "path": "misub/SubBoost_Standard_MiSub.ini",
+      "bytes": 4200,
+      "sha256": "209b89c13756cff89e06740f0f5f9ff0c4cc22c1f32cb5ccb1ca23e4b52e8262"
+    },
+    {
+      "path": "rules/clash/sb-ad.yaml",
+      "bytes": 34491,
+      "sha256": "4e5550333a17731af41e2e95a83fb71277846ff86672c92a459d377050888b35"
+    },
+    {
+      "path": "rules/clash/sb-ai.yaml",
+      "bytes": 9603,
+      "sha256": "cb46f6741838fa8f92af86aaaafeac449bfbcd83be3f01b4cd6c734dfec4ecc8"
+    },
+    {
+      "path": "rules/clash/sb-apple.yaml",
+      "bytes": 65049,
+      "sha256": "aba7c31007465cbea16071b2ff6293e9cf748aa61140796123b31c16efd1a3ee"
+    },
+    {
+      "path": "rules/clash/sb-cloud.yaml",
+      "bytes": 40200,
+      "sha256": "15e3d44dd2444fa94511a7d0b691d23a549825ffc6a5625fd95cb1a954474926"
+    },
+    {
+      "path": "rules/clash/sb-cn-2.yaml",
+      "bytes": 3541215,
+      "sha256": "9caf213b69465b3940d44729a95bfe2c131f51648ec3add597a66da845b03a55"
+    },
+    {
+      "path": "rules/clash/sb-cn.yaml",
+      "bytes": 448087,
+      "sha256": "9314171618dc758c50ccdd2f01eb8282ebffa75244f0005bc0fccb8b80fa4ce6"
+    },
+    {
+      "path": "rules/clash/sb-crypto.yaml",
+      "bytes": 1595,
+      "sha256": "284f473637f737ba188802853bc282a7f878226ccd356e5accc50082015c715f"
+    },
+    {
+      "path": "rules/clash/sb-dev-tools.yaml",
+      "bytes": 2147,
+      "sha256": "67aeec9099920d60e132095ccdbc3fe48ea70b053c14af5ce1112f699bbd7cea"
+    },
+    {
+      "path": "rules/clash/sb-discord.yaml",
+      "bytes": 1060,
+      "sha256": "9f9c1ce152788a31e7d4cbef04911fecdeed1dcc766257508a60b7a2d33a8998"
+    },
+    {
+      "path": "rules/clash/sb-disney.yaml",
+      "bytes": 8079,
+      "sha256": "6c7892bc761ae5060e9d0b2880115241e9ef6411aa05204f3d6674362a42aca5"
+    },
+    {
+      "path": "rules/clash/sb-education.yaml",
+      "bytes": 17542,
+      "sha256": "d050b6b3444faa6c0ce67e32cf4214854ce3dafe96d9af85cbbdadf9238701f7"
+    },
+    {
+      "path": "rules/clash/sb-gaming-console.yaml",
+      "bytes": 6294,
+      "sha256": "242ccbdfadeaea590d981cc3c9bbc170e727b2d5c42e68def2f2673cdb23a07a"
+    },
+    {
+      "path": "rules/clash/sb-gaming-pc.yaml",
+      "bytes": 12621,
+      "sha256": "9e78599cf6645ebd30df186f14b86669148c9192a26d7f07f0d158bbdfe9daec"
+    },
+    {
+      "path": "rules/clash/sb-github.yaml",
+      "bytes": 3706,
+      "sha256": "69d6d1122cc3977513a6adce7d31fcaa37bec6b4e8a8c2ecb624219071892a2c"
+    },
+    {
+      "path": "rules/clash/sb-global.yaml",
+      "bytes": 930949,
+      "sha256": "a7f9bba50a99e5d5618c090ca48dbd0b6286c62f498de9928c551298ab04686d"
+    },
+    {
+      "path": "rules/clash/sb-google.yaml",
+      "bytes": 266144,
+      "sha256": "9e85da2a4ba3a879d8a622ef4afa3f6b760ac4edd880142e82675f68126acba6"
+    },
+    {
+      "path": "rules/clash/sb-meta.yaml",
+      "bytes": 21406,
+      "sha256": "67ea6f52c575c4fe7f7dbfe41b3f633384d5747012cadf01d7d01eebb779ef68"
+    },
+    {
+      "path": "rules/clash/sb-microsoft.yaml",
+      "bytes": 27233,
+      "sha256": "9c50d3b346f8c5b00a83e36f878a6785096fda07e00f6fcd599866fb85a63289"
+    },
+    {
+      "path": "rules/clash/sb-netflix.yaml",
+      "bytes": 4935,
+      "sha256": "4c33bcbe3f5142846ce15ea91b152e71bb643ef7484f400ca762b6b22fc7d27e"
+    },
+    {
+      "path": "rules/clash/sb-news.yaml",
+      "bytes": 4499,
+      "sha256": "395a1333952cf85d3d63657085048000b1f195efde388473da2a4580de53a7d5"
+    },
+    {
+      "path": "rules/clash/sb-payment.yaml",
+      "bytes": 9419,
+      "sha256": "a4ca00d2c1744f1b9568f7752f5bbae37f1153a14cf0e68c2fd7f36044634c33"
+    },
+    {
+      "path": "rules/clash/sb-private.yaml",
+      "bytes": 5914,
+      "sha256": "712976b4dfa16aaa2e035b258d27e6ae1efae08d29a3121de84675b1d837a191"
+    },
+    {
+      "path": "rules/clash/sb-shopping.yaml",
+      "bytes": 21033,
+      "sha256": "e445bf6405b1e2df95c6eb30ece974c1549b7fdc4ae6cc74cc5d60d9b0e6c34f"
+    },
+    {
+      "path": "rules/clash/sb-social-other.yaml",
+      "bytes": 5284,
+      "sha256": "2ef208f574ba95d178f50e65ae8dcb314367d745fe8d40f46e1daddc543c0f80"
+    },
+    {
+      "path": "rules/clash/sb-steam.yaml",
+      "bytes": 2532,
+      "sha256": "ee0e01acbb16f1d74d61916448c9c6e68374812541b96853dcb6e69ab270821e"
+    },
+    {
+      "path": "rules/clash/sb-storage.yaml",
+      "bytes": 1173,
+      "sha256": "d8d2d101b4c2457f0ffd2a961d9b3fb330303befac384b408f8e0fc4820f4e02"
+    },
+    {
+      "path": "rules/clash/sb-streaming-asia.yaml",
+      "bytes": 2129,
+      "sha256": "ef44b61abfd5d2a7888d6ad930d7e7855c5913fe99fa907b8fe8fbeea5bd95d5"
+    },
+    {
+      "path": "rules/clash/sb-streaming-west-2.yaml",
+      "bytes": 7772,
+      "sha256": "a5876deb60102f79a48478cffea1d5a78a9ed6d5cf4e92bb97057c4a709f4163"
+    },
+    {
+      "path": "rules/clash/sb-streaming-west.yaml",
+      "bytes": 353,
+      "sha256": "4193b37020121cd19471dbb9d047b398bdb32fb268f3462d8bf43770aa856c58"
+    },
+    {
+      "path": "rules/clash/sb-telegram.yaml",
+      "bytes": 1046,
+      "sha256": "f6f56cdebb89d1034e5e1893fe6789d2d4403f708378a25b1b368dae4f360f16"
+    },
+    {
+      "path": "rules/clash/sb-twitter.yaml",
+      "bytes": 1417,
+      "sha256": "f51a570afb77fbd6366fbe047b18ae4ab7364bf6ec3a0b5ddfde1cfd12b77927"
+    },
+    {
+      "path": "rules/clash/sb-youtube.yaml",
+      "bytes": 6001,
+      "sha256": "a19ac8d3c3daf7d787bd3caf6a4cb1c7ce2db4998789e84c0e7a70cf56e2d98c"
+    },
+    {
+      "path": "rules/singbox/sb-ad.json",
+      "bytes": 18038,
+      "sha256": "7798446fa926d3da8657fe8f9581b8ebf1ca1965f937e2f86ea26a0cd483b8a1"
+    },
+    {
+      "path": "rules/singbox/sb-ai.json",
+      "bytes": 5084,
+      "sha256": "0de8eebb3f62a533768ced11de13e6abfeb5b06f4719c86ea9257b30ead859be"
+    },
+    {
+      "path": "rules/singbox/sb-apple.json",
+      "bytes": 35078,
+      "sha256": "39f5b9e3338c02b956705e319e8139134816f2d24716623127961393914041be"
+    },
+    {
+      "path": "rules/singbox/sb-cloud.json",
+      "bytes": 22776,
+      "sha256": "9ad1b070e5a3e648ce955d445b0ac64679564ca2677e8e572027d18e53617999"
+    },
+    {
+      "path": "rules/singbox/sb-cn-2.json",
+      "bytes": 1585946,
+      "sha256": "e53820758520d0e9dd7ed3d13cbb30c5ce11681a5e8923f15b0a982b49d1dbc6"
+    },
+    {
+      "path": "rules/singbox/sb-cn.json",
+      "bytes": 227249,
+      "sha256": "4129184c53062db4b1558dd1429ab50d8a9277dc79b30a04434a679571e48e7e"
+    },
+    {
+      "path": "rules/singbox/sb-crypto.json",
+      "bytes": 802,
+      "sha256": "aed74357b2eb98caa95bf8dcece5164336e6a2bbf159e3ad8f15b40dfef052db"
+    },
+    {
+      "path": "rules/singbox/sb-dev-tools.json",
+      "bytes": 1138,
+      "sha256": "2e12bb77a71afe59e57a6b143ed085a014c1c8d81da5087c249e79bd27a10e9d"
+    },
+    {
+      "path": "rules/singbox/sb-discord.json",
+      "bytes": 591,
+      "sha256": "f2ddb5039198671d30fe40021c8ea72a03fa1e5d314f793b52ad6b2a97848535"
+    },
+    {
+      "path": "rules/singbox/sb-disney.json",
+      "bytes": 4118,
+      "sha256": "2966498b54f40aa83e3ae92584439b7d2097d7a3b9387d6d713a2d4306ec7c82"
+    },
+    {
+      "path": "rules/singbox/sb-education.json",
+      "bytes": 8703,
+      "sha256": "5c17271a800310e371f0d1dbd881aeb653d053c8d351f9df8e88816955ba7332"
+    },
+    {
+      "path": "rules/singbox/sb-gaming-console.json",
+      "bytes": 3251,
+      "sha256": "c2eec08416029efa6cf97fbe513cd33521ecbd50178eb20de8c52ec9a4d19878"
+    },
+    {
+      "path": "rules/singbox/sb-gaming-pc.json",
+      "bytes": 6662,
+      "sha256": "fdf5b9762008cef2a7bd67d1812e92e0caa99907a926738b97b6e76294f2582a"
+    },
+    {
+      "path": "rules/singbox/sb-github.json",
+      "bytes": 2301,
+      "sha256": "fddbd5a6a0ac1b5db93a79d82f5337090620983329c9b93631bc6c5d9537210d"
+    },
+    {
+      "path": "rules/singbox/sb-global.json",
+      "bytes": 446190,
+      "sha256": "676f434ed5308c4533ee73d1da5b3352cf4343d5d8f933c0a2b52693f6823d3c"
+    },
+    {
+      "path": "rules/singbox/sb-google.json",
+      "bytes": 165193,
+      "sha256": "29c39c55ae98d9df46b8b7624e86dd8cc4257f90e424172b169762e19161d123"
+    },
+    {
+      "path": "rules/singbox/sb-meta.json",
+      "bytes": 11234,
+      "sha256": "d3f85c7d3940938840478aeef12ebd492f441be9e21b6ade9f700077347f5ffe"
+    },
+    {
+      "path": "rules/singbox/sb-microsoft.json",
+      "bytes": 14398,
+      "sha256": "8cc63523434ea75298c164df28e5c4a4da944b1211ccc3b3580efc652f6b00a8"
+    },
+    {
+      "path": "rules/singbox/sb-netflix.json",
+      "bytes": 3002,
+      "sha256": "4451889ddc09b1a1e4b08253c5b50713a5d91f777577c624a95b87085d9966f0"
+    },
+    {
+      "path": "rules/singbox/sb-news.json",
+      "bytes": 2374,
+      "sha256": "c059f19f8381c61384242a7ef8eff698183e1abcf80269a45e9d766ced39b214"
+    },
+    {
+      "path": "rules/singbox/sb-payment.json",
+      "bytes": 4864,
+      "sha256": "10507db0656412563b8b52c07f5189026a276ec9dc609ba03412828c5279f306"
+    },
+    {
+      "path": "rules/singbox/sb-private.json",
+      "bytes": 3239,
+      "sha256": "d6ec03d499147de0d937e6581bf0ab51669ef28bc69b1a84d7c1f8635e9c752e"
+    },
+    {
+      "path": "rules/singbox/sb-shopping.json",
+      "bytes": 10268,
+      "sha256": "26eeda276979cca8899873c6b110326fbb6eafdf5256da4042a7562ad2adb8f4"
+    },
+    {
+      "path": "rules/singbox/sb-social-other.json",
+      "bytes": 2673,
+      "sha256": "f4e84e90f4f0455de1129d9ff8e47702013d25fc5e4f08d9d672d1d065aabe02"
+    },
+    {
+      "path": "rules/singbox/sb-steam.json",
+      "bytes": 1469,
+      "sha256": "8b410656d2d7eb309e236fc3517911a8a1500c09e02cf3af69efb1bbb04e8f2c"
+    },
+    {
+      "path": "rules/singbox/sb-storage.json",
+      "bytes": 632,
+      "sha256": "0734b9a5851e110e43d48e60a5b20b604c442741674c6e6147c3d1137aaac278"
+    },
+    {
+      "path": "rules/singbox/sb-streaming-asia.json",
+      "bytes": 1156,
+      "sha256": "3de952f10acdf57ed756c254b34e3480b99c0e679c0f69c9c4dad5f20585a385"
+    },
+    {
+      "path": "rules/singbox/sb-streaming-west-2.json",
+      "bytes": 4063,
+      "sha256": "411399bb770f5c9dcae5fe227166b1bf3a3adae8f1d6dc155495d9ef211fbf01"
+    },
+    {
+      "path": "rules/singbox/sb-streaming-west.json",
+      "bytes": 244,
+      "sha256": "bd879a0d55b53463fa36842194c654dc7cfe168204875953b62f40a967b2ba0e"
+    },
+    {
+      "path": "rules/singbox/sb-telegram.json",
+      "bytes": 569,
+      "sha256": "eed782280cb0482dd7f26b7c48c7f65095960fc080a1491da27974b7eb9d30cb"
+    },
+    {
+      "path": "rules/singbox/sb-twitter.json",
+      "bytes": 791,
+      "sha256": "45b4318c98a2d9f791e1c1c0455215f9bcf687b542263b2ebe4d3ae6154d4d58"
+    },
+    {
+      "path": "rules/singbox/sb-youtube.json",
+      "bytes": 2814,
+      "sha256": "d10339d9e1f08af5b292315aeec3850366b0e248ba05c59b2983ef08e50d064a"
+    },
+    {
+      "path": "upstream.json",
+      "bytes": 235,
+      "sha256": "66272a243a4e92ac074873d1554b02c841ea5fbf45261f5760c41504df6f1574"
+    }
+  ]
+}
